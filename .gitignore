@@ -1,0 +1,11 @@
+*.ko
+*.o
+*.mod
+*.mod.c
+.*.cmd
+.*.d
+Module.symvers
+modules.order
+modules.builtin*
+.tmp_versions/
+amdgpu-trace-*/
